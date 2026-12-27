@@ -1,0 +1,20 @@
+{
+  "name": "newapi-qoder",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "dependencies": {
+    "@magpie-community/opencode-qoder-auth": "0.2.114"
+  },
+  "description": "Qoder adapter for New API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "start": "node server.mjs",
+    "login": "node login.mjs",
+    "key": "node login.mjs key"
+  }
+}
